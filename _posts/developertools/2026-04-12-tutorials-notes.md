@@ -54,10 +54,8 @@ tags: [Notes, Tutorials]
 - api security : [https://nitinkc.github.io/api-security/](https://nitinkc.github.io/api-security/){:target="_blank"}
 
 ## Security
-- Security Fundamentals: [https://nitinkc.github.io/system%20design/Security/](https://nitinkc.github.io/system%20design/Security/){:target="_blank"}
-- API Security: [https://nitinkc.github.io/api-security/](https://nitinkc.github.io/api-security/){:target="_blank"}
+- Security Fundamentals: [https://nitinkc.github.io/security-fundamentals/](https://nitinkc.github.io/security-fundamentals/){:target="_blank"}
 - Spring Security Reference: [https://nitinkc.github.io/spring-security-reference/](https://nitinkc.github.io/spring-security-reference/){:target="_blank"}
-- Enterprise Security for Forward Deployed Engineers: [https://nitinkc.github.io/Enterprise-security-FDE/](https://nitinkc.github.io/Enterprise-security-FDE/){:target="_blank"}
 - AI and LLM Security Agent System: [https://nitinkc.github.io/AI-LLM-Security-Agent-Systems/](https://nitinkc.github.io/AI-LLM-Security-Agent-Systems/)
 
 ## Infrastructure
