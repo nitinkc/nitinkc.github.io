@@ -1,6 +1,6 @@
 ---
 title: US Native Indians
-date: 2026-11-26 16:50:00
+date: 2026-11-28 16:50:00
 categories:
 - History
 tags:
